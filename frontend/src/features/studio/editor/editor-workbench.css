@@ -1,4 +1,4 @@
-/* AutoClip Studio Workbench — Domain Stylesheet Entrypoint (preserves exact cascade order) */
+/* ClipLemon Studio Workbench — Domain Stylesheet Entrypoint (preserves exact cascade order) */
 @import './styles/workbench-shell.css';
 @import './styles/workbench-stage.css';
 @import './styles/workbench-timeline.css';

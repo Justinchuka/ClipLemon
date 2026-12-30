@@ -150,7 +150,7 @@ export default function CreatorWrappedModal({
                 </div>
               </div>
             </div>
-            <span className="v4-brand-serif" style={{ fontSize: 20 }}>AutoClip</span>
+            <span className="v4-brand-serif" style={{ fontSize: 20 }}>ClipLemon</span>
           </div>
 
           <div className="v4-bento-top">

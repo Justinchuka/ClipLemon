@@ -149,7 +149,7 @@ export function browserTransport(): NoticeTransport {
       if (isDesktopShell()) {
         try {
           const { sendNotification } = await import('@tauri-apps/plugin-notification')
-          sendNotification({ title: 'AutoClip', body: copy })
+          sendNotification({ title: 'ClipLemon', body: copy })
           return {
             onclick: handler => { handler() },
           }

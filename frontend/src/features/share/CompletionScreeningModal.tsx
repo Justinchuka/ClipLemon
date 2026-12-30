@@ -124,7 +124,7 @@ export default function CompletionScreeningModal({
         >
           <div className="v4-share-head">
             <div className="v4-share-head__left">
-              <span className="v4-brand-serif">AutoClip</span>
+              <span className="v4-brand-serif">ClipLemon</span>
               <span className="v4-share-divider" aria-hidden="true" />
               <span className="v4-share-source-name" title={sourceName}>{sourceName}</span>
             </div>

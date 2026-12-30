@@ -139,7 +139,7 @@ export async function renderOpticalShareCardPng(opts: OpticalCardRenderOptions):
   const maxTitleW = opts.showQr ? innerW - 220 : innerW - 180
   ctx.fillStyle = '#141413'
   ctx.font = '600 34px -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif'
-  let titleText = (opts.title || 'AutoClip').trim()
+  let titleText = (opts.title || 'ClipLemon').trim()
   while (titleText.length > 4 && ctx.measureText(titleText).width > maxTitleW) {
     titleText = `${titleText.slice(0, -2)}…`
   }
@@ -149,7 +149,7 @@ export async function renderOpticalShareCardPng(opts: OpticalCardRenderOptions):
   ctx.font = '400 24px -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif'
   ctx.fillText(opts.subtitle, innerX, footerTop + 68)
 
-  // Right side: optional 8mm graphite micro-QR + AutoClip serif italic signature
+  // Right side: optional 8mm graphite micro-QR + ClipLemon serif italic signature
   if (opts.showQr && opts.qrDataUrl) {
     const qrImg = await loadImage(opts.qrDataUrl)
     const qrSize = 96
@@ -167,7 +167,7 @@ export async function renderOpticalShareCardPng(opts: OpticalCardRenderOptions):
     ctx.textAlign = 'right'
     ctx.fillStyle = '#141413'
     ctx.font = 'italic 600 30px Georgia, "Times New Roman", serif'
-    ctx.fillText('AutoClip', qrX - 24, footerTop + 44)
+    ctx.fillText('ClipLemon', qrX - 24, footerTop + 44)
     if (opts.qrHint) {
       ctx.fillStyle = '#8C8982'
       ctx.font = '400 18px -apple-system, BlinkMacSystemFont, sans-serif'
@@ -178,7 +178,7 @@ export async function renderOpticalShareCardPng(opts: OpticalCardRenderOptions):
     ctx.textAlign = 'right'
     ctx.fillStyle = '#141413'
     ctx.font = 'italic 600 36px Georgia, "Times New Roman", serif'
-    ctx.fillText('AutoClip', innerX + innerW, footerTop + 56)
+    ctx.fillText('ClipLemon', innerX + innerW, footerTop + 56)
     ctx.textAlign = 'left'
   }
 
@@ -239,7 +239,7 @@ export async function renderCreatorWrappedPng(
   ctx.textAlign = 'right'
   ctx.fillStyle = ink
   ctx.font = 'italic 600 38px Georgia, "Times New Roman", serif'
-  ctx.fillText('AutoClip', W - pad, pad + 52)
+  ctx.fillText('ClipLemon', W - pad, pad + 52)
   ctx.textAlign = 'left'
 
   // Top 2-col Bento
@@ -315,7 +315,7 @@ export async function renderCreatorWrappedPng(
   ctx.fillText(data.dominant_style_title, pad + 32, row3Y + 54)
   ctx.fillStyle = ink
   ctx.font = '600 32px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif'
-  ctx.fillText(data.dominant_style_subtitle || 'AutoClip Studio', pad + 32, row3Y + 110)
+  ctx.fillText(data.dominant_style_subtitle || 'ClipLemon Studio', pad + 32, row3Y + 110)
 
   // 90-day Monochrome Graphite Heatmap
   const row4Y = row3Y + row3H + gap

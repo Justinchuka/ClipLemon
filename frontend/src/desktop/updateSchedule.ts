@@ -93,7 +93,7 @@ export function previewNotes(body: string | null | undefined, max = 180): string
   return `${text.slice(0, max).trimEnd()}…`
 }
 
-const GENERIC_RELEASE_NOTE = /^AutoClip(?:\s+Desktop)?\s+v?\d+\.\d+(?:\.\d+)?(?:[-+.\w]*)?$/i
+const GENERIC_RELEASE_NOTE = /^ClipLemon(?:\s+Desktop)?\s+v?\d+\.\d+(?:\.\d+)?(?:[-+.\w]*)?$/i
 const TRAILING_ISSUE_REF = /\s*[（(]\s*#\d+(?:\s*[/,，、–—-]\s*#?\d+)*\s*[）)]\.?$/g
 
 function selectLocalizedSection(body: string, locale?: string): string {

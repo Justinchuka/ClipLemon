@@ -16,7 +16,7 @@ import ProviderFields from './ProviderFields'
 import { connectionReady, mainConnection, needsSetup } from './modelSettingsLogic'
 import { writeCachedSetupNeeded } from './setupStatusCache'
 import { setClipboardBannerSuppressed } from './keyGuideBus'
-import { registerAutoClipboardFocusWatch } from './keyGuideWatch'
+import { registerClipLemonboardFocusWatch } from './keyGuideWatch'
 import { readSponsorPromo, subscribeSponsorPromo } from './sponsorPromoWatch'
 import {
   NEUTRAL_PROVIDER_COPY,
@@ -118,7 +118,7 @@ export default function FirstRunSetup({
   const showing = open && needed && !!settings
   useEffect(() => {
     if (!showing) return
-    return registerAutoClipboardFocusWatch()
+    return registerClipLemonboardFocusWatch()
   }, [showing])
   useEffect(() => {
     if (!showing || step !== 'connect') return

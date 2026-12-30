@@ -28,6 +28,6 @@ export function OutputBrandingSwitch({ label, hint }: { label: string; hint: str
 export default function OutputBrandingSetting() {
   return <OutputBrandingSwitch
     label={t('自动添加品牌片尾')}
-    hint={t('默认开启，为自动成片及修改后的导出添加 1.8 秒 AutoClip 动画。关闭后不影响已生成的视频。')}
+    hint={t('默认开启，为自动成片及修改后的导出添加 1.8 秒 ClipLemon 动画。关闭后不影响已生成的视频。')}
   />
 }

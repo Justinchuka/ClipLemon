@@ -29,7 +29,7 @@ export default function EditingStyleVarsBar({
         <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
           <span>{t('editing_style.clone.accent')}</span>
           <div className="ac-clone-swatches">
-            {(['#FFE548', '#34D399', '#2D6BFF', '#FF4D4F'] as const).map(hex => (
+            {(['#FFE548', '#34D399', '#1E40AF', '#FF4D4F'] as const).map(hex => (
               <button
                 key={hex}
                 type="button"

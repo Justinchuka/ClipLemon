@@ -110,7 +110,7 @@ export function HeaderEditor({ value, onEdit }: Props) {
     </div>}
     {importing && <div className="ac-request-import">
       <Input.Password aria-label={t('HTTP Headers（JSON）')} autoComplete="new-password" value={importText}
-        placeholder='{"X-Client-Name": "AutoClip"}' status={importText && importInvalid ? 'error' : undefined}
+        placeholder='{"X-Client-Name": "ClipLemon"}' status={importText && importInvalid ? 'error' : undefined}
         onChange={e => setImportText(e.target.value)} />
       <div className="ac-request-import-actions">
         <Btn size="sm" variant="text" onClick={() => { setImporting(false); setImportText('') }}>{t('取消导入')}</Btn>

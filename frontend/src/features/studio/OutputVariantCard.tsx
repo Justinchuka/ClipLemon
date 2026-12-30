@@ -452,7 +452,7 @@ export default function OutputVariantCard({ projectId, variant, draft, job, onRe
         </p>
       )}
       {hasOutro && <p className="studio-output-hint">
-        {t('包含 Made with AutoClip 片尾')}{' · '}
+        {t('包含 Made with ClipLemon 片尾')}{' · '}
         <Link className="ac-link" to="/settings?section=outro">{t('设置')}</Link>
       </p>}
       {draft?.fallback_origin === 'local_quick_cut' && <p className="studio-output-hint">{t('快速保底成片 · 可编辑导出')}</p>}

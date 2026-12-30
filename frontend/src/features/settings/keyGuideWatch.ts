@@ -47,7 +47,7 @@ export function setKeyGuideTargets(next: GuideTarget[]) {
  * Only mounted key-setup surfaces (Settings AI tab / FirstRunSetup) register this,
  * so normal browsing/playback pages never read the system clipboard on window focus.
  */
-export function registerAutoClipboardFocusWatch(): () => void {
+export function registerClipLemonboardFocusWatch(): () => void {
   autoClipboardWatchers += 1
   void scanClipboard('focus')
   let released = false

@@ -165,3 +165,8 @@ control/
 
 # Python 打包产物
 *.egg-info/
+
+# Runtime state: databases, locks, caches, downloaded models/runtimes
+data/
+# Locally downloaded static ffmpeg binaries (pinned URLs live in scripts/ffmpeg-*.env)
+resources/ffmpeg/

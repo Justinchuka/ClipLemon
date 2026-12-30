@@ -138,7 +138,7 @@ export default function OpticalShareCardModal({
       >
         <div className="v4-share-head">
           <div className="v4-share-head__left">
-            <span className="v4-brand-serif">AutoClip</span>
+            <span className="v4-brand-serif">ClipLemon</span>
             <span className="v4-share-divider" aria-hidden="true" />
             <span className="v4-share-source-name">{t('share.v4.card_modal_title')}</span>
           </div>
@@ -183,7 +183,7 @@ export default function OpticalShareCardModal({
                   <div className="v4-optical-card__sub">{subtitle}</div>
                 </div>
                 <div className="v4-optical-card__sig">
-                  <span className="v4-brand-serif" style={{ fontSize: 15 }}>AutoClip</span>
+                  <span className="v4-brand-serif" style={{ fontSize: 15 }}>ClipLemon</span>
                   {showQr && qrDataUrl && (
                     <img
                       className="v4-micro-qr"

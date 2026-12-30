@@ -1,4 +1,4 @@
-/* AutoClip Studio Quick-Output — Domain Stylesheet Entrypoint (preserves exact cascade order) */
+/* ClipLemon Studio Quick-Output — Domain Stylesheet Entrypoint (preserves exact cascade order) */
 @import './styles/quick-output-platform-feedback.css';
 @import './styles/quick-output-cover.css';
 @import './styles/quick-output-results.css';

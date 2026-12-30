@@ -417,7 +417,7 @@ export const UpdateToast: React.FC = () => {
     ? update.error
     : update.phase === 'downloading'
       ? t('正在下载 {{version}}', { version: update.version })
-      : t('重启以完成 AutoClip {{version}} 的安装。正在做的项目会保留。', { version: update.version })
+      : t('重启以完成 ClipLemon {{version}} 的安装。正在做的项目会保留。', { version: update.version })
 
   return (
     <div className="ac-update-toast" role="status" aria-live="polite" data-phase={update.phase}>

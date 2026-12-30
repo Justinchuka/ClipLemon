@@ -8,10 +8,10 @@ const RATING_INTERVAL_MS = 7 * 86400000
 const STAR_KEY = 'autoclip.star-prompt.v1'
 const STAR_INTERVAL_MS = 30 * 86400000
 
-/** Caption the user pastes next to the posted video. Nothing is uploaded by AutoClip. */
+/** Caption the user pastes next to the posted video. Nothing is uploaded by ClipLemon. */
 export function shareCaption(title: string | undefined, english = false): string {
   // The credit is pasted with the post, so it follows the platform's language, not the app's.
-  const credit = `${english ? 'Made with AutoClip' : t('用 AutoClip 剪的')} · ${REPO_URL}`
+  const credit = `${english ? 'Made with ClipLemon' : t('用 ClipLemon 剪的')} · ${REPO_URL}`
   return title?.trim() ? `${title.trim()}\n\n${credit}` : credit
 }
 

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   AutoClip · Calm Premium app primitives (see DESIGN.md → App Layer)
+   ClipLemon · Calm Premium app primitives (see DESIGN.md → App Layer)
    Plain CSS on top of the --ac-* tokens in index.css. No AntD here.
    ========================================================================== */
 
@@ -622,7 +622,7 @@
 }
 .ac-thumb-progress-fill {
   height: 100%;
-  background: var(--ac-accent, #2D6BFF);
+  background: var(--ac-accent, #1E40AF);
   transition: width 0.35s ease;
 }
 .ac-thumb-progress-track.is-indeterminate .ac-thumb-progress-fill {

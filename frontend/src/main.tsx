@@ -157,14 +157,15 @@ function ThemedApp() {
       theme={{
       algorithm: isDark ? antdTheme.darkAlgorithm : antdTheme.defaultAlgorithm,
       token: {
-        // Calm Premium tokens — see DESIGN.md
-        colorPrimary: isDark ? '#5A8BFF' : '#2D6BFF',
-        colorText: isDark ? '#ECEAE6' : '#1A1A19',
-        colorTextSecondary: isDark ? '#A6A29B' : '#6E6B66',
-        colorBgBase: isDark ? '#19181A' : '#F6F5F3',
-        colorBgContainer: isDark ? '#211F22' : '#FFFFFF',
-        colorBorder: isDark ? '#2C2A2D' : '#EBE9E4',
-        colorBorderSecondary: isDark ? '#232124' : '#F0EEEA',
+        // ClipLemon · Lemon & Deep Blue theme
+        colorPrimary: isDark ? '#F5DF1E' : '#1E40AF',
+        colorTextLightSolid: isDark ? '#0A1840' : '#FFFFFF',
+        colorText: isDark ? '#EAEFFF' : '#131A33',
+        colorTextSecondary: isDark ? '#9FB0E0' : '#5A6488',
+        colorBgBase: isDark ? '#0A1840' : '#F2F4FD',
+        colorBgContainer: isDark ? '#122355' : '#FFFFFF',
+        colorBorder: isDark ? '#1E3168' : '#DDE3F5',
+        colorBorderSecondary: isDark ? '#182A5E' : '#E9EDFA',
         borderRadius: 10,
         fontFamily: '"Geist","PingFang SC","Noto Sans SC",system-ui,-apple-system,sans-serif',
         controlHeight: 38,

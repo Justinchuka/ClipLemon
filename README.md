@@ -2,13 +2,15 @@
 
 <div align="center">
 
-<img src="src-tauri/icons/128x128.png" alt="AutoClip" width="76" height="76">
+<img src="src-tauri/icons/128x128.png" alt="ClipLemon" width="76" height="76">
 
-# AutoClip
+# ClipLemon
 
 ### Turn any video, link, or live stream into ready-to-post clips.
 
 **The open-source OpusClip alternative** — local-first AI clipping for **podcasts, interviews, and gaming streams** with smart reframing, captions, covers, titles, and built-in **MCP for AI agents**. Zero subscriptions, no paywall.
+
+> **ClipLemon** is a rebranded, lemon-and-deep-blue themed fork of [AutoClip](https://github.com/zhouxiaoka/autoclip) (MIT). All credit for the original work goes to the AutoClip authors.
 
 <br>
 

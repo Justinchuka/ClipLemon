@@ -22,7 +22,7 @@ import {
 } from './templateCatalogClient'
 import './TemplateCloneModal.css'
 
-const SWATCHES = ['#FFE548', '#34D399', '#2D6BFF', '#FF4D4F'] as const
+const SWATCHES = ['#FFE548', '#34D399', '#1E40AF', '#FF4D4F'] as const
 
 type Props = {
   open: boolean

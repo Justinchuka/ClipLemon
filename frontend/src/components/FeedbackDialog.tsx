@@ -124,7 +124,7 @@ const FeedbackDialog: React.FC<FeedbackDialogProps> = ({ open, onClose, context 
             category === 'bug'
               ? t("发生了什么？做了哪一步、预期是什么、实际看到什么。")
               : category === 'idea'
-                ? t("你想让 AutoClip 帮你做到什么？")
+                ? t("你想让 ClipLemon 帮你做到什么？")
                 : t("想说什么都可以。")
           }
           value={text}

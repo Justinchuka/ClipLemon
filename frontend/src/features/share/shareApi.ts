@@ -71,12 +71,12 @@ export function buildCommentToolNote(locale: string, styleName?: string): string
   const isZh = (locale || '').toLowerCase().startsWith('zh')
   if (isZh) {
     return styleName
-      ? `本条用免费开源工具 AutoClip 本地自动剪出（同款「${styleName}」风格搜 autoclip.tv）`
-      : '本条用免费开源工具 AutoClip 本地自动剪出（同款风格搜 autoclip.tv）'
+      ? `本条用免费开源工具 ClipLemon 本地自动剪出（同款「${styleName}」风格搜 autoclip.tv）`
+      : '本条用免费开源工具 ClipLemon 本地自动剪出（同款风格搜 autoclip.tv）'
   }
   return styleName
-    ? `Cut locally with free open-source AutoClip (style "${styleName}" at autoclip.tv)`
-    : 'Cut locally with free open-source AutoClip (get the style at autoclip.tv)'
+    ? `Cut locally with free open-source ClipLemon (style "${styleName}" at autoclip.tv)`
+    : 'Cut locally with free open-source ClipLemon (get the style at autoclip.tv)'
 }
 
 export function encodeWrappedFallbackUrl(payload: Record<string, unknown>): string {
@@ -204,7 +204,7 @@ export function buildLocalFallbackWrapped(
   }
   return {
     year,
-    creator_handle: 'AutoClip Creator',
+    creator_handle: 'ClipLemon Creator',
     milestone_badge: milestone,
     total_clips: safeClips,
     total_projects: safeProjects,
@@ -215,7 +215,7 @@ export function buildLocalFallbackWrapped(
     local_watermark_free_pct: 100,
     active_days_90d: safeClips > 0 ? 1 : 0,
     dominant_style_title: topStyles[0]?.name || 'Editorial',
-    dominant_style_subtitle: topStyles.slice(0, 3).map(s => s.name).join(' · ') || 'AutoClip Studio',
+    dominant_style_subtitle: topStyles.slice(0, 3).map(s => s.name).join(' · ') || 'ClipLemon Studio',
     top_styles: topStyles.slice(0, 3),
     heatmap_90d: heatmap,
     share_short_url: null,
@@ -343,7 +343,7 @@ export function normalizeCreatorWrappedResponse(
     creator_handle:
       typeof raw.creator_handle === 'string' && raw.creator_handle
         ? raw.creator_handle
-        : 'AutoClip Creator',
+        : 'ClipLemon Creator',
     milestone_badge: milestoneBadge,
     milestone_code: milestoneCode,
     total_clips: totalClips,
@@ -363,7 +363,7 @@ export function normalizeCreatorWrappedResponse(
         ? raw.active_days_90d
         : heatmap.filter(d => d.count > 0).length,
     dominant_style_title: topStyles[0]?.name || 'Editorial',
-    dominant_style_subtitle: topStyles.slice(0, 3).map(s => s.name).join(' · ') || 'AutoClip Studio',
+    dominant_style_subtitle: topStyles.slice(0, 3).map(s => s.name).join(' · ') || 'ClipLemon Studio',
     top_styles: topStyles,
     heatmap_90d: heatmap,
     daily_counts_90d: dailyCounts,
