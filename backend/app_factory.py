@@ -66,7 +66,7 @@ def create_app(mode: str = "web") -> FastAPI:
     
     # 创建 FastAPI 应用
     app = FastAPI(
-        title="AutoClip API",
+        title="ClipLemon API",
         description="AI视频切片处理API",
         version=__version__,
         docs_url="/docs",
@@ -107,7 +107,7 @@ def create_app(mode: str = "web") -> FastAPI:
     # 启动事件
     @app.on_event("startup")
     async def startup_event():
-        logger.info(f"启动 AutoClip API 服务 (模式: {mode})...")
+        logger.info(f"启动 ClipLemon API 服务 (模式: {mode})...")
         from backend.core.settings_auth import warn_if_non_loopback_without_token
         warn_if_non_loopback_without_token()
         try:
@@ -214,7 +214,7 @@ def create_app(mode: str = "web") -> FastAPI:
     # 关闭事件
     @app.on_event("shutdown")
     async def shutdown_event():
-        logger.info("正在关闭 AutoClip API 服务...")
+        logger.info("正在关闭 ClipLemon API 服务...")
         try:
             if mode != "desktop":
                 try:

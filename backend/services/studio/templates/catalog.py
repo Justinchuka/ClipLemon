@@ -115,7 +115,7 @@ class CatalogEntry(BaseModel):
     download_url: str = Field(min_length=8, max_length=2048)
     size_bytes: int = Field(default=0, ge=0, le=MAX_ARCHIVE_BYTES)
     min_app_version: str | None = Field(default=None, max_length=32)
-    author: str = Field(default='AutoClip', max_length=64)
+    author: str = Field(default='ClipLemon', max_length=64)
     featured: bool = False
     badge: str | None = Field(default=None, max_length=24)
     status: str = Field(default='published', max_length=24)

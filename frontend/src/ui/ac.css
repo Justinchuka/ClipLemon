@@ -622,7 +622,7 @@
 }
 .ac-thumb-progress-fill {
   height: 100%;
-  background: var(--ac-accent, #1E40AF);
+  background: var(--ac-accent, #0F5EBB);
   transition: width 0.35s ease;
 }
 .ac-thumb-progress-track.is-indeterminate .ac-thumb-progress-fill {

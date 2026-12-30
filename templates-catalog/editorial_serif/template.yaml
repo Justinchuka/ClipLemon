@@ -43,7 +43,7 @@ meta:
   category: general
   order: 64
   package_version: "2.2.0"
-  author: AutoClip
+  author: ClipLemon
   preview_layout: crop
 variables:
   - key: accent_color

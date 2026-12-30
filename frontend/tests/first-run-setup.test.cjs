@@ -95,7 +95,7 @@ test('first-run chooser defaults to APIMart, opens its register URL, and never p
   assert.equal(dialog?.props.title, '选择 AI 服务商')
   assert.equal(dialog?.props.description, undefined)
   assert.equal(JSON.stringify(nodes).includes('没有字幕的视频需要转写'), false)
-  assert.equal(JSON.stringify(nodes).includes('AutoClip 通过 AI 服务商理解视频'), false)
+  assert.equal(JSON.stringify(nodes).includes('ClipLemon 通过 AI 服务商理解视频'), false)
   const options = radios(nodes)
   assert.equal(options[0].props['aria-checked'], true)
   assert.match(textOf(options[0]), /APIMart/)

@@ -163,7 +163,7 @@ test('parseUpdateNotes extracts localized bullet lists without truncation and Up
     'Fixed Gemini setup and automatic fallback to an available model',
     'Improved local Ollama timeout budget and thinking-model JSON parsing',
   ])
-  assert.deepEqual([...schedule.parseUpdateNotes('AutoClip Desktop v1.6.2', 'en')], [])
+  assert.deepEqual([...schedule.parseUpdateNotes('ClipLemon Desktop v1.6.2', 'en')], [])
 
   const promptSrc = fs.readFileSync(
     path.join(__dirname, '../src/desktop/UpdatePrompt.tsx'),

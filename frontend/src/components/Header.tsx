@@ -35,7 +35,7 @@ const Header: React.FC = () => {
       {/* Wordmark */}
       <div className="ac-header-brand" onClick={() => navigate('/')}>
         <span className="ac-header-wordmark">
-          Auto<em style={{ fontStyle: 'italic' }}>Clip</em>
+          Clip<em style={{ fontStyle: 'italic' }}>Lemon</em>
         </span>
       </div>
 

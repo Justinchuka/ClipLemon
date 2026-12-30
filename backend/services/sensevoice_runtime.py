@@ -347,7 +347,7 @@ def _installation_command(runtime):
     binary = 'torch,torchaudio'
     if bundled:
         if not list(wheels.glob('editdistance-0.8.1-*.whl')):
-            raise RuntimeError('SenseVoice 本地组件缺失，请重新安装 AutoClip 后重试')
+            raise RuntimeError('SenseVoice 本地组件缺失，请重新安装 ClipLemon 后重试')
         # CPython 3.13 has no upstream editdistance wheel. The release builder
         # supplies one for this portable interpreter; never compile on a user's machine.
         binary += ',editdistance'

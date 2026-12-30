@@ -307,7 +307,7 @@ def build_nle_ir(
         project_id=project_id,
         draft_id=draft.id,
         revision=draft.revision,
-        title=draft.title.strip() or 'AutoClip Sequence',
+        title=draft.title.strip() or 'ClipLemon Sequence',
         source_path=source_path,
         source_width=source_w,
         source_height=source_h,

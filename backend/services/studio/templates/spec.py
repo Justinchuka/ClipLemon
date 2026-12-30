@@ -77,7 +77,7 @@ class MetaSpec(BaseModel):
     order: int = Field(default=100, ge=0, le=10000)
     package_version: str = Field(default='1.0.0', pattern=r'^\d+\.\d+\.\d+([-.][a-zA-Z0-9.]+)?$')
     min_app_version: str | None = Field(default=None, max_length=32)
-    author: str = Field(default='AutoClip', max_length=64)
+    author: str = Field(default='ClipLemon', max_length=64)
     preview_layout: Literal['crop', 'blur', 'fit'] = 'blur'
     collection: str | None = Field(default=None, max_length=64)
     archetype: str | None = Field(default=None, max_length=64)

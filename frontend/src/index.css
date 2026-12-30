@@ -19,13 +19,13 @@
 /* ===== ClipLemon · Lemon & Deep Blue design tokens ===== */
 :root{
   --ac-bg:#F2F4FD; --ac-card:#FFFFFF; --ac-ink:#131A33; --ac-sub:#5A6488; --ac-muted:#9AA3C0;
-  --ac-line:#DDE3F5; --ac-line-2:#E9EDFA; --ac-accent:#1E40AF; --ac-thumb:#E8ECFA; --ac-sel:#E9EEFC;
-  --ac-cta-bg:#F5DF1E; --ac-cta-fg:#0A1840; --ac-ok:#5BB36A; --ac-error:#E66A5C; --ac-warn:#E6B23C;
-  --ac-lemon:#F5DF1E; --ac-navy:#0A1840; --ac-blue:#1E40AF;
+  --ac-line:#DDE3F5; --ac-line-2:#E9EDFA; --ac-accent:#0F5EBB; --ac-thumb:#E8ECFA; --ac-sel:#E9EEFC;
+  --ac-cta-bg:#EBF74C; --ac-cta-fg:#07213E; --ac-ok:#5BB36A; --ac-error:#E66A5C; --ac-warn:#E6B23C;
+  --ac-lemon:#EBF74C; --ac-navy:#07213E; --ac-blue:#0F5EBB;
   --ac-font-sans:"Geist",-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Segoe UI",system-ui,sans-serif;
   --ac-font-serif:"Instrument Serif","New York","Iowan Old Style","Palatino Linotype",Georgia,"Times New Roman",serif;
   --ac-font-mono:"Geist Mono","SF Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  --ac-shadow:0 1px 2px rgba(13,28,84,.05), 0 8px 24px rgba(13,28,84,.08);
+  --ac-shadow:0 1px 2px rgba(7,33,62,.05), 0 8px 24px rgba(7,33,62,.08);
   /* Motion Design System (Apple Spring + Material 3 Expressive) */
   --ac-ease-spring:cubic-bezier(0.22, 1, 0.36, 1);
   --ac-ease-snappy:cubic-bezier(0.2, 0.9, 0.3, 1.05);
@@ -40,9 +40,9 @@
   --ac-radius:16px; --ac-radius-sm:10px; --ac-radius-pill:999px;
 }
 [data-theme="dark"]{
-  --ac-bg:#0A1840; --ac-card:#122355; --ac-ink:#EAEFFF; --ac-sub:#9FB0E0; --ac-muted:#7385B8;
-  --ac-line:#1E3168; --ac-line-2:#182A5E; --ac-accent:#F5DF1E; --ac-thumb:#1A2C63; --ac-sel:#1C2F6B;
-  --ac-cta-bg:#F5DF1E; --ac-cta-fg:#0A1840;
+  --ac-bg:#07213E; --ac-card:#0F3054; --ac-ink:#EAEFFF; --ac-sub:#9FB0E0; --ac-muted:#7385B8;
+  --ac-line:#1A3A63; --ac-line-2:#15345C; --ac-accent:#EBF74C; --ac-thumb:#173660; --ac-sel:#193968;
+  --ac-cta-bg:#EBF74C; --ac-cta-fg:#07213E;
   --ac-shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.4);
 }
 html,body,#root{background:var(--ac-bg);color:var(--ac-ink);}
@@ -53,47 +53,47 @@ body{font-family:var(--ac-font-sans);-webkit-font-smoothing:antialiased;}
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 224 60% 10%;
+    --foreground: 212 60% 10%;
     --card: 0 0% 100%;
-    --card-foreground: 224 60% 10%;
+    --card-foreground: 212 60% 10%;
     --popover: 0 0% 100%;
-    --popover-foreground: 224 60% 10%;
-    --primary: 226 79% 37%;
+    --popover-foreground: 212 60% 10%;
+    --primary: 212 85% 40%;
     --primary-foreground: 0 0% 100%;
     --secondary: 216 60% 96%;
-    --secondary-foreground: 224 60% 10%;
+    --secondary-foreground: 212 60% 10%;
     --muted: 216 60% 96%;
     --muted-foreground: 223 20% 42%;
     --accent: 216 60% 96%;
-    --accent-foreground: 224 60% 10%;
+    --accent-foreground: 212 60% 10%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
     --border: 217 60% 91%;
     --input: 217 60% 91%;
-    --ring: 226 79% 37%;
+    --ring: 212 85% 40%;
     --radius: 0.5rem;
   }
 
   .dark {
-    --background: 224 73% 15%;
+    --background: 212 80% 14%;
     --foreground: 216 100% 95%;
-    --card: 224 60% 19%;
+    --card: 212 65% 19%;
     --card-foreground: 216 100% 95%;
-    --popover: 224 60% 19%;
+    --popover: 212 65% 19%;
     --popover-foreground: 216 100% 95%;
-    --primary: 51 92% 59%;
-    --primary-foreground: 224 73% 15%;
-    --secondary: 222 45% 22%;
+    --primary: 64 92% 63%;
+    --primary-foreground: 212 80% 14%;
+    --secondary: 214 50% 22%;
     --secondary-foreground: 216 100% 95%;
-    --muted: 222 45% 22%;
+    --muted: 214 50% 22%;
     --muted-foreground: 218 30% 65%;
-    --accent: 51 92% 59%;
-    --accent-foreground: 224 73% 15%;
+    --accent: 64 92% 63%;
+    --accent-foreground: 212 80% 14%;
     --destructive: 0 62.8% 45%;
     --destructive-foreground: 210 40% 98%;
-    --border: 222 45% 24%;
+    --border: 214 50% 24%;
     --input: 222 45% 24%;
-    --ring: 51 92% 68%;
+    --ring: 64 92% 70%;
   }
 }
 

@@ -437,7 +437,7 @@ def failure_message(code: int, failures: list[str], what: str) -> str:
     if error_code(code, failures) == "pip_network":
         return NETWORK_MESSAGE
     if code == NO_WHEEL_EXIT:
-        return f"安装失败：当前系统没有可用的{what}预编译包。请把 AutoClip 更新到最新版。"
+        return f"安装失败：当前系统没有可用的{what}预编译包。请把 ClipLemon 更新到最新版。"
     if code == SOURCE_BUILD_EXIT:
         return "安装失败：没有拿到预编译包，已停止从源码编译。请检查网络后重试。"
     if len(failures) > 1:

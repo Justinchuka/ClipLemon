@@ -29,7 +29,7 @@ def build_parser() -> argparse.ArgumentParser:
     c = _cli()
     p = argparse.ArgumentParser(
         prog="autoclip",
-        description="AutoClip 命令行：一条命令把长视频切成高光片段。",
+        description="ClipLemon 命令行：一条命令把长视频切成高光片段。",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog=c.__doc__.split("\n\n", 1)[1] if c.__doc__ else None,
     )
@@ -133,7 +133,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
     m.set_defaults(func=c.cmd_mcp)
     mi_sub = m.add_subparsers(dest="mcp_cmd")
-    mi = mi_sub.add_parser("install", help="把 AutoClip 写进 MCP 客户端配置（目前支持 opencode）")
+    mi = mi_sub.add_parser("install", help="把 ClipLemon 写进 MCP 客户端配置（目前支持 opencode）")
     mi.add_argument("client", nargs="?", default="opencode", choices=["opencode"], help="MCP 客户端（默认 opencode）")
     mi.add_argument(
         "--scope",

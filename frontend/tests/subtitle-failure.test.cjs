@@ -17,7 +17,7 @@ function loadClassifier() {
 
 const { classifySubtitleFailure } = loadClassifier()
 
-const LEGACY = '没有字幕可分析：视频不带字幕，且本地转写没有生成结果。 到「设置 → 默认模型 → 语音转字幕」安装 Whisper 模型让 AutoClip 自动转写，或导入 .srt 字幕后重试。'
+const LEGACY = '没有字幕可分析：视频不带字幕，且本地转写没有生成结果。 到「设置 → 默认模型 → 语音转字幕」安装 Whisper 模型让 ClipLemon 自动转写，或导入 .srt 字幕后重试。'
 
 test('classifies structured codes and the four user-facing cases', () => {
   assert.equal(classifySubtitleFailure('anything', 'whisper_not_installed'), 'whisper_not_installed')

@@ -315,7 +315,7 @@
 }
 
 .ac-sdot.completed { background: #3e9b52; }
-.ac-sdot.scheduled, .ac-sdot.submitted { background: #1E40AF; }
+.ac-sdot.scheduled, .ac-sdot.submitted { background: #0F5EBB; }
 .ac-sdot.partial, .ac-sdot.failed, .ac-sdot.interrupted { background: #d9534f; }
 .ac-sdot.cancelled { background: var(--ac-muted); }
 

@@ -193,7 +193,7 @@ test('v2 dynamic providers validate strictly, appear in catalog, and persist as 
     id: 'cloudgw',
     name: { zh: '云网关', en: 'CloudGW' },
     base_url: 'https://router.cloudgw.example/api/v1',
-    register_url: 'https://www.cloudgw.example/?from=AutoClip',
+    register_url: 'https://www.cloudgw.example/?from=ClipLemon',
     docs_url: 'https://console.cloudgw.example/keys',
     hint: { zh: '测试云网关。', en: 'Test cloud gateway.' },
     offer: { zh: '送5元', en: '$5 credit' },
@@ -206,12 +206,12 @@ test('v2 dynamic providers validate strictly, appear in catalog, and persist as 
     choices: ['cloudgw', 'apimart', 'other'],
     default: 'cloudgw',
     statuses: { cloudgw: 'healthy', apimart: 'healthy' },
-    register_urls: { cloudgw: 'https://www.cloudgw.example/?from=AutoClip' },
+    register_urls: { cloudgw: 'https://www.cloudgw.example/?from=ClipLemon' },
     providers: [dynProvider],
   })
   assert.ok(applied)
   assert.equal(applied.defaultChoice, 'cloudgw')
-  assert.equal(applied.registerUrls.cloudgw, 'https://www.cloudgw.example/?from=AutoClip')
+  assert.equal(applied.registerUrls.cloudgw, 'https://www.cloudgw.example/?from=ClipLemon')
   assert.equal(applied.providers.length, 1)
   assert.equal(applied.providers[0].id, 'cloudgw')
   assert.equal(applied.providers[0].baseUrl, 'https://router.cloudgw.example/api/v1')
@@ -235,7 +235,7 @@ test('v2 dynamic providers validate strictly, appear in catalog, and persist as 
   assert.equal(promo.applySponsorPromo({
     choices: ['cloudgw', 'other'],
     default: 'cloudgw',
-    register_urls: { cloudgw: 'https://evil.example/?from=AutoClip' },
+    register_urls: { cloudgw: 'https://evil.example/?from=ClipLemon' },
     providers: [dynProvider],
   }), null)
 
@@ -261,7 +261,7 @@ test('v2 dynamic providers validate strictly, appear in catalog, and persist as 
     registerUrls: applied.registerUrls,
     providers: applied.providers,
   })
-  assert.equal(state.promotionRegisterUrl('cloudgw', ''), 'https://www.cloudgw.example/?from=AutoClip')
+  assert.equal(state.promotionRegisterUrl('cloudgw', ''), 'https://www.cloudgw.example/?from=ClipLemon')
   const preset = presetsMod.getProvider('cloudgw')
   assert.ok(preset)
   assert.equal(preset.dynamic, true)
@@ -305,7 +305,7 @@ test('v2 dynamic providers hot-update through sponsorPromoWatch (create, update,
     id: 'cloudgw',
     name: { zh: '云网关', en: 'CloudGW' },
     base_url: 'https://router.cloudgw.example/api/v1',
-    register_url: 'https://www.cloudgw.example/?from=AutoClip',
+    register_url: 'https://www.cloudgw.example/?from=ClipLemon',
     docs_url: 'https://console.cloudgw.example/keys',
     hint: { zh: '初始说明', en: 'Initial hint' },
     capabilities: ['language'],
@@ -318,7 +318,7 @@ test('v2 dynamic providers hot-update through sponsorPromoWatch (create, update,
       sequence: 10, revision: 1, instance: 'inst-1', pending: false, source: 'cache',
       choices: ['cloudgw', 'apimart', 'other'], default: 'cloudgw',
       statuses: { cloudgw: 'healthy', apimart: 'healthy' },
-      register_urls: { cloudgw: 'https://www.cloudgw.example/?from=AutoClip' },
+      register_urls: { cloudgw: 'https://www.cloudgw.example/?from=ClipLemon' },
       providers: [dynV1],
     },
     // Update (seq 11)
@@ -326,7 +326,7 @@ test('v2 dynamic providers hot-update through sponsorPromoWatch (create, update,
       sequence: 11, revision: 2, instance: 'inst-1', pending: false, source: 'cache',
       choices: ['cloudgw', 'apimart', 'other'], default: 'cloudgw',
       statuses: { cloudgw: 'healthy', apimart: 'healthy' },
-      register_urls: { cloudgw: 'https://www.cloudgw.example/?from=AutoClip' },
+      register_urls: { cloudgw: 'https://www.cloudgw.example/?from=ClipLemon' },
       providers: [{ ...dynV1, name: { zh: '云网关 Pro', en: 'CloudGW Pro' }, hint: { zh: '更新说明', en: 'Updated hint' } }],
     },
     // Delete (seq 12)

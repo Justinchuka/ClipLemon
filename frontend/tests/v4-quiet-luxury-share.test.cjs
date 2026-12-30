@@ -21,10 +21,10 @@ test('shareApi pure helpers produce deterministic monochrome outputs', () => {
 
   // buildCommentToolNote
   const zhNote = mod.buildCommentToolNote('zh')
-  assert.match(zhNote, /AutoClip/)
+  assert.match(zhNote, /ClipLemon/)
   assert.match(zhNote, /开源/)
   const enNote = mod.buildCommentToolNote('en')
-  assert.match(enNote, /AutoClip/)
+  assert.match(enNote, /ClipLemon/)
   assert.match(enNote, /open-source/i)
 
   // buildFallbackMicroQrSvg

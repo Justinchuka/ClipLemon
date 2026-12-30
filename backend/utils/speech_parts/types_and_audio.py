@@ -357,7 +357,7 @@ def describe_whisper_failure(exc: BaseException) -> str:
     if isinstance(exc, ImportError) or "dll load failed" in low or "winerror 126" in low:
         return (
             "Whisper 运行时依赖加载失败。请到「设置 → 默认模型 → 语音转字幕」卸载后重新安装 Whisper，"
-            "然后重启 AutoClip；Windows 用户还需检查 Microsoft Visual C++ 运行库。"
+            "然后重启 ClipLemon；Windows 用户还需检查 Microsoft Visual C++ 运行库。"
         )
     if isinstance(exc, MemoryError) or any(token in low for token in ("out of memory", "bad_alloc", "cannot allocate memory")):
         return "Whisper 转写时内存不足。请到「设置 → 默认模型 → 语音转字幕」改用 tiny 或 base 模型，关闭其他占用内存的程序后重试。"

@@ -26,7 +26,7 @@
   right: -8px;
   padding: 1px 5px;
   border-radius: 999px;
-  background: var(--ac-accent, #1E40AF);
+  background: var(--ac-accent, #0F5EBB);
   color: #fff;
   font-size: 9px;
   font-weight: 700;
@@ -358,8 +358,8 @@
   color: #fff;
 }
 .ac-clone-dot.is-active {
-  background: var(--ac-accent, #1E40AF);
-  border-color: var(--ac-accent, #1E40AF);
+  background: var(--ac-accent, #0F5EBB);
+  border-color: var(--ac-accent, #0F5EBB);
   color: #fff;
 }
 .ac-clone-sec-row {
@@ -430,7 +430,7 @@
   transition: transform .15s ease;
 }
 .ac-clone-toggle.is-on {
-  background: var(--ac-accent, #1E40AF);
+  background: var(--ac-accent, #0F5EBB);
 }
 .ac-clone-toggle.is-on::after {
   transform: translateX(14px);

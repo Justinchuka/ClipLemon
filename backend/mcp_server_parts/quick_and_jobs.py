@@ -467,7 +467,7 @@ def list_providers() -> Dict[str, Any]:
 
 
 def register_core_tools(server: Any) -> None:
-    server.tool(name="get_version", description="读取 AutoClip CLI / MCP 的版本号，核对同事的测试环境。")(get_version)
+    server.tool(name="get_version", description="读取 ClipLemon CLI / MCP 的版本号，核对同事的测试环境。")(get_version)
     server.tool(
         name="prepare_media",
         description="零 API Key 预处理（不调用任何 LLM）：导入本地视频或 HTTPS YouTube/B 站链接，执行本地转写并返回 project_id、视频时长、srt_path 与字幕分段，供当前 Agent 用自身订阅额度分析高光后再调用 render_from_plan 出片。",
@@ -514,7 +514,7 @@ def register_core_tools(server: Any) -> None:
         name="get_project",
         description="读取一个已处理项目的切片（标题 / 时间 / 评分 / 文件）、合集与输出目录。",
     )(get_project)
-    server.tool(name="list_projects", description="列出最近的 AutoClip 项目（与桌面应用共用数据目录）。")(list_projects)
+    server.tool(name="list_projects", description="列出最近的 ClipLemon 项目（与桌面应用共用数据目录）。")(list_projects)
     server.tool(
         name="list_providers",
         description="可用的模型提供商与本地预设（ollama / lmstudio 的默认地址与模型），以及当前正在用的配置。",

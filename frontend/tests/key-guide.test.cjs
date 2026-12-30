@@ -261,7 +261,7 @@ test('Web mode never calls navigator.clipboard.readText on startup or focus, whi
   watch.setKeyGuideTargets(TARGETS)
 
   const stop = watch.startKeyGuideWatch()
-  const unregister = watch.registerAutoClipboardFocusWatch()
+  const unregister = watch.registerClipLemonboardFocusWatch()
   win.dispatchEvent(new win.Event('focus'))
   await new Promise(resolve => setTimeout(resolve, 20))
   assert.equal(readCount, 0, 'Web mode must never call navigator.clipboard.readText on startup or window focus')
@@ -307,7 +307,7 @@ test('Desktop mode only auto-reads clipboard on focus while a key-setup surface 
   assert.equal(tauriReadCount, 0, 'Desktop mode must not read clipboard on focus outside Settings / FirstRunSetup')
   assert.equal(offers.length, 0)
 
-  const unregister = watch.registerAutoClipboardFocusWatch()
+  const unregister = watch.registerClipLemonboardFocusWatch()
   await new Promise(resolve => setTimeout(resolve, 20))
   assert.equal(tauriReadCount, 1, 'Registering key-setup surface enables desktop focus clipboard detection')
   assert.equal(offers.length, 1)

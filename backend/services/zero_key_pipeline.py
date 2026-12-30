@@ -4,7 +4,7 @@ Allows host AI agents (Claude Code, Codex CLI, Cursor, Gemini CLI, DeepSeek
 Harness, etc.) to use their own subscription quota for transcript analysis,
 highlight selection, and copywriting while delegating all local media download,
 local transcription, template rendering, cover typography, and publish-kit
-packaging to AutoClip with ZERO LLM API calls.
+packaging to ClipLemon with ZERO LLM API calls.
 """
 from __future__ import annotations
 
@@ -606,7 +606,7 @@ def _apply_zero_key_portrait_framing(
             if draft.layout == "crop":
                 warn_msg = (
                     "竖屏智能取景已回退居中裁切（原因: framing_runtime_missing — "
-                    "请先在 AutoClip 桌面端完成一次竖屏自动取景以安装人物识别组件，或确认数据目录下 framing-runtime 已就绪后重试；"
+                    "请先在 ClipLemon 桌面端完成一次竖屏自动取景以安装人物识别组件，或确认数据目录下 framing-runtime 已就绪后重试；"
                     "也可改用 --portrait-layout blur 保留完整画面）"
                 )
                 logger.warning("Zero-key portrait framing skipped (framing_runtime_missing); falling back to center crop")

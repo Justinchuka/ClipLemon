@@ -220,7 +220,7 @@ class DesktopServiceManager:
             )
             self.server_thread.start()
             
-            self.logger.info(f"🚀 AutoClip Desktop 服务启动成功")
+            self.logger.info(f"🚀 ClipLemon Desktop 服务启动成功")
             self.logger.info(f"🌐 API地址: http://{self.config.host}:<dynamic>")
             
         except Exception as e:
@@ -352,7 +352,7 @@ def main():
     manager = get_service_manager()
     config = manager.config
     
-    print(f"🚀 启动 AutoClip Desktop v{config.app_version}")
+    print(f"🚀 启动 ClipLemon Desktop v{config.app_version}")
     print(f"📁 数据目录: {config.paths.data_dir}")
     print(f"🌐 服务地址: http://{config.host}:0 (自动分配端口)")
     

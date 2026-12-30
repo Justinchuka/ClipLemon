@@ -152,7 +152,7 @@ class DesktopConfig:
 
     @property
     def app_name(self) -> str:
-        return "AutoClip"
+        return "ClipLemon"
 
     @property
     def app_version(self) -> str:

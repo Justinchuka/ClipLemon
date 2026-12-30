@@ -1,4 +1,4 @@
-"""把 AutoClip 接入 opencode CLI（opencode.json 的 mcp 配置）。
+"""把 ClipLemon 接入 opencode CLI（opencode.json 的 mcp 配置）。
 
 opencode（https://opencode.ai）的本地 MCP server 写在配置文件的 mcp 段：
 

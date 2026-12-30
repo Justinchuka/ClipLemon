@@ -354,7 +354,7 @@ def start_local_preview(
     project = Project(
         id=project_id,
         name=title,
-        description='Zero-key local style preview rendered with AutoClip Studio',
+        description='Zero-key local style preview rendered with ClipLemon Studio',
         project_type=ProjectType.DEFAULT,
         status=ProjectStatus.COMPLETED,
         video_path=str(input_video),
@@ -384,7 +384,7 @@ def start_local_preview(
         audience_language='zh' if is_zh else 'en',
         source_language='zh' if is_zh else 'en',
         title_lines=[title[:28]],
-        kicker='AutoClip',
+        kicker='ClipLemon',
         cues=cues,
         captions_enabled=has_subtitles,
     )

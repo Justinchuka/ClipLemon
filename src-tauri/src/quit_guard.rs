@@ -129,27 +129,27 @@ pub struct AppQuitMenuItem(pub MenuItem<tauri::Wry>);
 #[cfg(target_os = "macos")]
 fn app_quit_label(language: &str) -> &'static str {
     match language {
-        "zh" => "退出 AutoClip",
-        "zh-TW" => "結束 AutoClip",
-        "ja" => "AutoClip を終了",
-        "ko" => "AutoClip 종료",
-        "es" => "Salir de AutoClip",
-        "pt" => "Sair do AutoClip",
-        "ru" => "Выйти из AutoClip",
-        "fr" => "Quitter AutoClip",
-        "id" => "Keluar dari AutoClip",
-        "tr" => "AutoClip'ten Çık",
-        "vi" => "Thoát AutoClip",
-        "de" => "AutoClip beenden",
-        "it" => "Esci da AutoClip",
-        "pl" => "Zakończ AutoClip",
-        "th" => "ออกจาก AutoClip",
-        "nl" => "AutoClip afsluiten",
-        "uk" => "Вийти з AutoClip",
-        "hi" => "AutoClip बंद करें",
-        "ar" => "إنهاء AutoClip",
-        "fa" => "خروج از AutoClip",
-        _ => "Quit AutoClip",
+        "zh" => "退出 ClipLemon",
+        "zh-TW" => "結束 ClipLemon",
+        "ja" => "ClipLemon を終了",
+        "ko" => "ClipLemon 종료",
+        "es" => "Salir de ClipLemon",
+        "pt" => "Sair do ClipLemon",
+        "ru" => "Выйти из ClipLemon",
+        "fr" => "Quitter ClipLemon",
+        "id" => "Keluar dari ClipLemon",
+        "tr" => "ClipLemon'ten Çık",
+        "vi" => "Thoát ClipLemon",
+        "de" => "ClipLemon beenden",
+        "it" => "Esci da ClipLemon",
+        "pl" => "Zakończ ClipLemon",
+        "th" => "ออกจาก ClipLemon",
+        "nl" => "ClipLemon afsluiten",
+        "uk" => "Вийти з ClipLemon",
+        "hi" => "ClipLemon बंद करें",
+        "ar" => "إنهاء ClipLemon",
+        "fa" => "خروج از ClipLemon",
+        _ => "Quit ClipLemon",
     }
 }
 
@@ -272,17 +272,17 @@ mod tests {
     #[test]
     fn app_quit_label_covers_all_21_locales() {
         let en = super::app_quit_label("en");
-        assert_eq!(en, "Quit AutoClip");
-        assert_eq!(super::app_quit_label("zh"), "退出 AutoClip");
-        assert_eq!(super::app_quit_label("fr"), "Quitter AutoClip");
-        assert_eq!(super::app_quit_label("it"), "Esci da AutoClip");
-        assert_eq!(super::app_quit_label("pl"), "Zakończ AutoClip");
-        assert_eq!(super::app_quit_label("th"), "ออกจาก AutoClip");
-        assert_eq!(super::app_quit_label("nl"), "AutoClip afsluiten");
-        assert_eq!(super::app_quit_label("uk"), "Вийти з AutoClip");
-        assert_eq!(super::app_quit_label("hi"), "AutoClip बंद करें");
-        assert_eq!(super::app_quit_label("ar"), "إنهاء AutoClip");
-        assert_eq!(super::app_quit_label("fa"), "خروج از AutoClip");
+        assert_eq!(en, "Quit ClipLemon");
+        assert_eq!(super::app_quit_label("zh"), "退出 ClipLemon");
+        assert_eq!(super::app_quit_label("fr"), "Quitter ClipLemon");
+        assert_eq!(super::app_quit_label("it"), "Esci da ClipLemon");
+        assert_eq!(super::app_quit_label("pl"), "Zakończ ClipLemon");
+        assert_eq!(super::app_quit_label("th"), "ออกจาก ClipLemon");
+        assert_eq!(super::app_quit_label("nl"), "ClipLemon afsluiten");
+        assert_eq!(super::app_quit_label("uk"), "Вийти з ClipLemon");
+        assert_eq!(super::app_quit_label("hi"), "ClipLemon बंद करें");
+        assert_eq!(super::app_quit_label("ar"), "إنهاء ClipLemon");
+        assert_eq!(super::app_quit_label("fa"), "خروج از ClipLemon");
 
         let non_english = [
             "zh", "zh-TW", "ja", "ko", "es", "pt", "ru", "fr", "id", "tr", "vi", "de", "it",
@@ -292,7 +292,7 @@ mod tests {
         for lang in non_english {
             let label = super::app_quit_label(lang);
             assert_ne!(label, en, "locale {lang} must not fall back to English quit label");
-            assert!(label.contains("AutoClip"), "locale {lang} quit label should name AutoClip");
+            assert!(label.contains("ClipLemon"), "locale {lang} quit label should name ClipLemon");
         }
     }
 }

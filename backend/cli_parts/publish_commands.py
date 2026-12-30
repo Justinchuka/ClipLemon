@@ -399,12 +399,12 @@ def cmd_mcp(args: argparse.Namespace) -> int:
 
 def _print_opencode_next_steps() -> None:
     c = _cli()
-    print(c._dim("  在 opencode 里直接说：把 C:\\Videos\\talk.mp4 切片，它会调 AutoClip 的 MCP 工具"))
+    print(c._dim("  在 opencode 里直接说：把 C:\\Videos\\talk.mp4 切片，它会调 ClipLemon 的 MCP 工具"))
     print(c._dim("  模型没配好先跑 autoclip doctor；opencode 要新开会话才会加载新的 MCP"))
 
 
 def cmd_mcp_install(args: argparse.Namespace) -> int:
-    """把 AutoClip 写进 MCP 客户端配置；目前支持 opencode。"""
+    """把 ClipLemon 写进 MCP 客户端配置；目前支持 opencode。"""
     from backend.services import opencode_setup
 
     c = _cli()

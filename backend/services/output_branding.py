@@ -281,7 +281,7 @@ def _text_outro(outro: Path, width: int, height: int, params: dict) -> None:
     """Fallback when the designed animation is missing: one dark second with the credit line."""
     ffmpeg = get_ffmpeg_path()
     layout = 'mono' if params['channels'] == 1 else 'stereo'
-    drawtext = f"drawtext={_font_arg()}:text='Made with AutoClip':x=(w-text_w)/2:y=(h-text_h)/2:fontsize={max(22, round(width * .035))}:fontcolor=white"
+    drawtext = f"drawtext={_font_arg()}:text='Made with ClipLemon':x=(w-text_w)/2:y=(h-text_h)/2:fontsize={max(22, round(width * .035))}:fontcolor=white"
     _ffmpeg([
         ffmpeg, '-v', 'error', '-f', 'lavfi', '-i', f"color=c=0x1A1A19:s={width}x{height}:d=1:r={params['fps']}",
         '-f', 'lavfi', '-i', f"anullsrc=channel_layout={layout}:sample_rate={params['sample_rate']}", '-t', '1',

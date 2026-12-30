@@ -796,7 +796,7 @@ test('dynamic providers omit the generic sponsor badge and show only clean offer
     notices: {},
     registerUrls: {
       apimart: 'https://go.apimart.ai/tw-autoclip',
-      shengsuanyun: 'https://www.shengsuanyun.com/?from=AutoClip',
+      shengsuanyun: 'https://www.shengsuanyun.com/?from=ClipLemon',
       aimlapi: 'https://aimlapi.com/?ref=kris',
     },
     providers: [
@@ -804,13 +804,13 @@ test('dynamic providers omit the generic sponsor badge and show only clean offer
         id: 'shengsuanyun',
         name: { en: 'SSY Cloud', zh: '胜算云' },
         baseUrl: 'https://router.shengsuanyun.com/api/v1',
-        registerUrl: 'https://www.shengsuanyun.com/?from=AutoClip',
+        registerUrl: 'https://www.shengsuanyun.com/?from=ClipLemon',
         docsUrl: 'https://console.shengsuanyun.com/user/overview',
         placeholder: 'sk-…',
         capabilities: ['language', 'image'],
         group: 'recommended',
         offer: { en: '¥5 free credit', zh: '注册送 5 元额度' },
-        hint: { en: 'Sign up via AutoClip link for ¥5 free credit.', zh: '通过 AutoClip 链接注册送 5 元额度。' },
+        hint: { en: 'Sign up via ClipLemon link for ¥5 free credit.', zh: '通过 ClipLemon 链接注册送 5 元额度。' },
       },
       {
         id: 'aimlapi',
@@ -844,7 +844,7 @@ test('dynamic providers omit the generic sponsor badge and show only clean offer
       onBack: () => {},
     })
     assert.match(textOf(ssyDetail), /¥5 free credit/)
-    assert.match(textOf(ssyDetail), /Sign up via AutoClip link for ¥5 free credit/)
+    assert.match(textOf(ssyDetail), /Sign up via ClipLemon link for ¥5 free credit/)
     assert.doesNotMatch(textOf(ssyDetail), /settings\.providers\.badge\.sponsor/)
 
     const aimlDetail = Detail({
@@ -871,7 +871,7 @@ test('dynamic providers omit the generic sponsor badge and show only clean offer
       registerUrls: {
         apimart: 'https://go.apimart.ai/tw-autoclip',
         cometapi: 'https://www.cometapi.com/?ref=kris',
-        shengsuanyun: 'https://www.shengsuanyun.com/?from=AutoClip',
+        shengsuanyun: 'https://www.shengsuanyun.com/?from=ClipLemon',
         aimlapi: 'https://aimlapi.com/?ref=kris',
       },
       providers: [
@@ -879,7 +879,7 @@ test('dynamic providers omit the generic sponsor badge and show only clean offer
           id: 'shengsuanyun',
           name: { en: 'SSY Cloud', zh: '胜算云' },
           baseUrl: 'https://router.shengsuanyun.com/api/v1',
-          registerUrl: 'https://www.shengsuanyun.com/?from=AutoClip',
+          registerUrl: 'https://www.shengsuanyun.com/?from=ClipLemon',
           docsUrl: 'https://console.shengsuanyun.com/user/overview',
           placeholder: 'sk-…',
           capabilities: ['language', 'image'],

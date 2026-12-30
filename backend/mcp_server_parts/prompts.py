@@ -1,4 +1,4 @@
-"""MCP prompt recipes exposed by the AutoClip MCP server."""
+"""MCP prompt recipes exposed by the ClipLemon MCP server."""
 from __future__ import annotations
 
 from typing import Any
@@ -35,7 +35,7 @@ def prompt_clip_podcast_to_shorts(
     max_clips: int = 5,
 ) -> str:
     return (
-        f"请使用 AutoClip 处理 `{source}`：\n"
+        f"请使用 ClipLemon 处理 `{source}`：\n"
         f"1. 调用 `get_version` 与 `list_styles` 确认版本与 `{template}` 风格可用。\n"
         f'2. 调用 `start_quick_output(source="{source}", platforms={[p.strip() for p in platforms.split(",") if p.strip()]}, goal="content", template="{template}", max_clips={max_clips}, portrait_layout="crop")`。\n'
         f"3. 按 `poll_after_sec` 轮询 `get_quick_output_status` 并汇报进度。\n"
@@ -58,7 +58,7 @@ def prompt_clip_zero_api_key(
 
 def prompt_clone_viral_style(reference_video: str, target_video: str) -> str:
     return (
-        f"请按 `skills/template-cloner/SKILL.md` 拆解参考视频 `{reference_video}` 的视觉排版、字体与配色，生成并热安装为新的 AutoClip 模板；"
+        f"请按 `skills/template-cloner/SKILL.md` 拆解参考视频 `{reference_video}` 的视觉排版、字体与配色，生成并热安装为新的 ClipLemon 模板；"
         f"然后调用 `list_styles` 确认新模板已就绪，再用 `start_quick_output` 把 `{target_video}` 按新模板渲染成片并导出发布包。"
     )
 
@@ -91,7 +91,7 @@ def register_prompts(server: Any) -> None:
     )(prompt_clip_zero_api_key)
     server.prompt(
         name="clone_viral_style",
-        description="参考一条爆款短视频，提取并克隆其字幕排版/配色风格为全新 AutoClip 模板并套用出片。",
+        description="参考一条爆款短视频，提取并克隆其字幕排版/配色风格为全新 ClipLemon 模板并套用出片。",
     )(prompt_clone_viral_style)
     server.prompt(
         name="batch_repurpose_folder",

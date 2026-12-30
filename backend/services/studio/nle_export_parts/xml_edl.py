@@ -240,7 +240,7 @@ def render_fcpxml(ir: NleTimelineIR) -> str:
         )
 
     lib = ET.SubElement(root, 'library')
-    evt = ET.SubElement(lib, 'event', name='AutoClip Export')
+    evt = ET.SubElement(lib, 'event', name='ClipLemon Export')
     proj = ET.SubElement(evt, 'project', name=ir.title)
     seq = ET.SubElement(
         proj,

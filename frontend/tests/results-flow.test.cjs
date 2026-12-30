@@ -41,8 +41,8 @@ test('a clip reason never becomes an event property', () => {
 test('the combined caption adds a credit line without replacing the post', () => {
   const text = pack.captionWithCredit('标题\n\n简介', 'xiaohongshu')
   assert.match(text, /^标题/)
-  assert.match(text, /用 AutoClip 剪的/)
-  assert.match(pack.captionWithCredit('Title', 'tiktok'), /Made with AutoClip/)
+  assert.match(text, /用 ClipLemon 剪的/)
+  assert.match(pack.captionWithCredit('Title', 'tiktok'), /Made with ClipLemon/)
   assert.equal(pack.coverArtifact('xiaohongshu'), 'cover_3x4')
   assert.equal(pack.coverArtifact('douyin'), null)
 })

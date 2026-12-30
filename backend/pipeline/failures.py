@@ -89,7 +89,7 @@ def llm_key_failure(stage: str, message: str) -> PipelineFailure:
     return PipelineFailure(stage, message, HINT_BRING_OWN_KEY, code=CODE_LLM_NOT_CONFIGURED)
 
 
-HINT_SUBTITLE = "到「设置 → 默认模型 → 语音转字幕」安装 Whisper 模型让 AutoClip 自动转写，或导入 .srt 字幕后重试。"
+HINT_SUBTITLE = "到「设置 → 默认模型 → 语音转字幕」安装 Whisper 模型让 ClipLemon 自动转写，或导入 .srt 字幕后重试。"
 HINT_LOWER_THRESHOLD = "到「设置 → 服务商与模型 → 最低评分阈值」调低后重试，或换一个更强的模型。"
 HINT_CHECK_FFMPEG = "确认 ffmpeg 可用（桌面版内置；Docker / 脚本模式请检查 PATH），以及原视频文件完整可播放。"
 # Legacy fallback when a caller returns [] without Step 2 diagnostics.

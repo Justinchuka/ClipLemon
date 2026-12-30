@@ -1,4 +1,4 @@
-//! Keep the system awake while AutoClip is producing (R2).
+//! Keep the system awake while ClipLemon is producing (R2).
 //! Allows display sleep; prevents system idle sleep. Idempotent.
 //!
 //! # Windows thread binding (P2 #15)
@@ -38,9 +38,9 @@ pub fn is_held() -> bool {
 /// frontend's grace delay, so it must not say production is running.
 pub fn keep_awake_tooltip(held: bool) -> &'static str {
     if held {
-        "AutoClip — 已阻止休眠"
+        "ClipLemon — 已阻止休眠"
     } else {
-        "AutoClip"
+        "ClipLemon"
     }
 }
 
@@ -140,7 +140,7 @@ mod mac {
         }
         // PreventUserIdleSystemSleep: system stays awake; display may still sleep.
         let ty = cf_string("PreventUserIdleSystemSleep")?;
-        let name = cf_string("AutoClip producing")?;
+        let name = cf_string("ClipLemon producing")?;
         let mut id: IOPMAssertionID = 0;
         let status = unsafe { IOPMAssertionCreateWithName(ty, K_IOPM_ASSERTION_LEVEL_ON, name, &mut id) };
         unsafe {
@@ -243,7 +243,7 @@ mod tests {
         let on = keep_awake_tooltip(true);
         assert!(!on.contains("制作中"), "{on}");
         assert!(on.contains("阻止休眠"), "{on}");
-        assert_eq!(keep_awake_tooltip(false), "AutoClip");
+        assert_eq!(keep_awake_tooltip(false), "ClipLemon");
     }
 
     #[test]

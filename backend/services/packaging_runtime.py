@@ -250,7 +250,7 @@ def _playwright_importable() -> bool:
         if not missing and not _runtime_import_error:
             logger.warning("包装运行时导入失败: %s", type(exc).__name__)
         _runtime_import_error = "" if missing else (
-            "包装运行时依赖加载失败。请重新安装高级包装组件后重启 AutoClip。"
+            "包装运行时依赖加载失败。请重新安装高级包装组件后重启 ClipLemon。"
         )
         return False
     _runtime_import_error = ""

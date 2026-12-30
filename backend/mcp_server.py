@@ -1,5 +1,5 @@
 """
-AutoClip MCP server（stdio；Facade，核心工具与提示词按职责拆至 mcp_server_parts/）。
+ClipLemon MCP server（stdio；Facade，核心工具与提示词按职责拆至 mcp_server_parts/）。
 """
 from __future__ import annotations
 
@@ -79,7 +79,7 @@ from backend.mcp_server_parts.quick_and_jobs import (  # noqa: E402
     start_quick_output,
 )
 
-INSTRUCTIONS = """AutoClip 把长视频自动制作成适合指定平台的视频、封面、发布文案和 ZIP 发布包。
+INSTRUCTIONS = """ClipLemon 把长视频自动制作成适合指定平台的视频、封面、发布文案和 ZIP 发布包。
 优先用 start_quick_output + get_quick_output_status；platforms 支持 douyin、xiaohongshu、bilibili、tiktok、reels、shorts、youtube_long。
 共用桌面的模型与片尾设置；没有字幕时自动转写。完成后 export_kits=true 获取发布包。
 【零 API Key 模式（复用当前 Claude Code / Codex / Cursor / Gemini 订阅额度）】：

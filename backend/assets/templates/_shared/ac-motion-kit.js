@@ -1,4 +1,4 @@
-/* AutoClip ac-motion-kit v1 — deterministic seek-safe visual storytelling runtime.
+/* ClipLemon ac-motion-kit v1 — deterministic seek-safe visual storytelling runtime.
  * 3 skins (kinetic_frameless, warm_paper_collage, swiss_editorial)
  * x 5 flagship cards (stat_kpi, bullet_list, keyword_pop, trend_spark, compare_ab)
  * x 6 motion primitives (rule_draw, clip_wipe, svg_stroke_draw, slam_spring, counter_roll, stagger_cascade).

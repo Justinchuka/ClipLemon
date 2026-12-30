@@ -104,7 +104,7 @@ def credentials(provider, value=None, *, remove=False):
     try:
         store = keychain()
         key = credential_id()
-        service = 'AutoClip replay ' + provider
+        service = 'ClipLemon replay ' + provider
         marker = _connected_marker(provider)
         if remove:
             if store.get_password(service, key):
@@ -174,7 +174,7 @@ def google_callback(flow):
             self.send_header('Content-Type', 'text/plain; charset=utf-8')
             self.send_header('Cache-Control', 'no-store')
             self.end_headers()
-            self.wfile.write(b'AutoClip: return to the app to continue.')
+            self.wfile.write(b'ClipLemon: return to the app to continue.')
 
     class LoopbackServer(HTTPServer):
         def get_request(self):

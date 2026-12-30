@@ -475,7 +475,7 @@ def _do_update(index_url: Optional[str]) -> None:
             ensure_on_path()
         _clear_install_error()
         msg = (
-            f"yt-dlp 已更新至 {staged_ver}，重启 AutoClip 后生效"
+            f"yt-dlp 已更新至 {staged_ver}，重启 ClipLemon 后生效"
             if was_loaded
             else f"yt-dlp 已更新至 {staged_ver}"
         )
@@ -530,7 +530,7 @@ def rollback_to_previous() -> Dict[str, Any]:
                     ensure_on_path()
                 _clear_install_error()
                 msg = (
-                    f"已回滚至上一版本 yt-dlp ({probed})，重启 AutoClip 后生效"
+                    f"已回滚至上一版本 yt-dlp ({probed})，重启 ClipLemon 后生效"
                     if was_loaded
                     else f"已回滚至上一版本 yt-dlp ({probed})"
                 )
@@ -614,9 +614,9 @@ def reset_to_bundled() -> Dict[str, Any]:
             if install_dir.exists():
                 shutil.rmtree(install_dir, ignore_errors=True)
             if (install_dir / "yt_dlp" / "__init__.py").is_file() or _pointer_path().exists():
-                return {"success": False, "message": "下载器文件正被占用，请重启 AutoClip 后重试"}
+                return {"success": False, "message": "下载器文件正被占用，请重启 ClipLemon 后重试"}
         _clear_install_error()
-        msg = "已恢复内置下载器版本，重启 AutoClip 后生效" if was_loaded else "已恢复内置下载器版本"
+        msg = "已恢复内置下载器版本，重启 ClipLemon 后生效" if was_loaded else "已恢复内置下载器版本"
         _set_state(status="idle", progress=0, message=msg, error_code="", restart_required=was_loaded)
         return {"success": True, "message": msg, "restart_required": was_loaded}
     except Exception as exc:  # noqa: BLE001

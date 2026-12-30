@@ -575,7 +575,7 @@ def environment_report() -> Dict[str, Any]:
                     "libass": False,
                     "error": (
                         f"{ff} 缺少 libass（subtitles/ass 滤镜），无法烧录字幕。"
-                        "macOS 建议下载内置静态 FFmpeg 的 AutoClip 桌面版，或运行 "
+                        "macOS 建议下载内置静态 FFmpeg 的 ClipLemon 桌面版，或运行 "
                         "brew install homebrew-ffmpeg/ffmpeg/ffmpeg --with-libass"
                     ),
                 }

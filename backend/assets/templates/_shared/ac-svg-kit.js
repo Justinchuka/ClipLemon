@@ -1,4 +1,4 @@
-/* Shared deterministic SVG typography & easing kit for AutoClip HTML templates. */
+/* Shared deterministic SVG typography & easing kit for ClipLemon HTML templates. */
 (function (global) {
   'use strict';
 

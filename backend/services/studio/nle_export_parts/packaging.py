@@ -22,7 +22,7 @@ def _nle():
 
 def _import_guide_text(ir: NleTimelineIR, fmt: NleFormat) -> str:
     return (
-        f'AutoClip NLE Export — {ir.title}\n'
+        f'ClipLemon NLE Export — {ir.title}\n'
         f'Format: {fmt}\n'
         f'Canvas: {ir.canvas_width}x{ir.canvas_height} @ {ir.fps_spec.fps:.3f} fps\n'
         f'Scenes: {len(ir.scenes)} | Captions: {len(ir.cues)}\n'
@@ -66,7 +66,7 @@ def package_nle_archive(ir: NleTimelineIR, fmt: NleFormat) -> tuple[str, bytes]:
             zf.writestr('IMPORT_GUIDE.txt', guide.encode('utf-8'))
             filename = f'{base}-edl.zip'
         elif fmt in ('jianying', 'capcut'):
-            folder = f'{base}-AutoClip'
+            folder = f'{base}-ClipLemon'
             files = m.render_jianying_draft(ir, target_app=fmt)
             for rel, content in files.items():
                 zf.writestr(f'{folder}/{rel}', content.encode('utf-8'))
@@ -144,7 +144,7 @@ def write_local_jianying_draft(
         raise UserFacingError('草稿目录不存在，请改用「下载草稿 ZIP」')
 
     draft_uuid = str(uuid.uuid4()).upper()
-    slug = m.sanitize_filename(ir.title, fallback='AutoClip')[:32]
+    slug = m.sanitize_filename(ir.title, fallback='ClipLemon')[:32]
     folder_name = f'{slug}_{draft_uuid[:8]}'
     dest = (root / folder_name).resolve()
 

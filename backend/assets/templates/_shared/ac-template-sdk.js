@@ -1,4 +1,4 @@
-/* AutoClip Shared Template SDK (zero-dependency, deterministic, offline-safe).
+/* ClipLemon Shared Template SDK (zero-dependency, deterministic, offline-safe).
    Every function is pure with respect to (data, t) so renderFrame(t) is seek-safe. */
 (function (global) {
   'use strict';
@@ -212,7 +212,7 @@
     occupiedRects: occupiedRects
   };
 
-  /* AutoClip Motion Kit v2 (ac-motion-kit): deterministic atomic motion primitives,
+  /* ClipLemon Motion Kit v2 (ac-motion-kit): deterministic atomic motion primitives,
      multi-language caption chunking, reusable SVG overlay components, brand variables,
      and optional GSAP paused-timeline bridge. */
   function clamp01(x) { return x < 0 ? 0 : (x > 1 ? 1 : x); }

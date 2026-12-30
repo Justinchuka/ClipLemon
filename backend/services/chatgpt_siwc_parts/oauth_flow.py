@@ -52,13 +52,13 @@ def _start_loopback_callback(flow: dict[str, Any], port: int) -> str:
                 html = (
                     "<!doctype html><html><body style='font-family:system-ui;padding:32px;text-align:center'>"
                     "<h3>Sign-in was not completed</h3>"
-                    "<p>You can close this tab and return to AutoClip.</p></body></html>"
+                    "<p>You can close this tab and return to ClipLemon.</p></body></html>"
                 )
             else:
                 html = (
                     "<!doctype html><html><body style='font-family:system-ui;padding:32px;text-align:center'>"
-                    "<h3>Signed in to AutoClip</h3>"
-                    "<p>Authorization received. You can close this tab and return to AutoClip.</p></body></html>"
+                    "<h3>Signed in to ClipLemon</h3>"
+                    "<p>Authorization received. You can close this tab and return to ClipLemon.</p></body></html>"
                 )
             self.wfile.write(html.encode("utf-8"))
 
@@ -75,7 +75,7 @@ def _start_loopback_callback(flow: dict[str, Any], port: int) -> str:
     except OSError:
         raise s.SIWCError(
             "callback_port_unavailable",
-            "Local sign-in callback port is unavailable. Close other copies of AutoClip and retry.",
+            "Local sign-in callback port is unavailable. Close other copies of ClipLemon and retry.",
             retryable=True,
         ) from None
     server.timeout = 0.25
